@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommandCenter.Core", "src\CommandCenter.Core\CommandCenter.Core.csproj", "{D63561F7-EFC3-461D-81A1-8ECF1C676AAD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommandCenter.Infrastructure", "src\CommandCenter.Infrastructure\CommandCenter.Infrastructure.csproj", "{0D7D167B-4BFF-4065-89E7-CE5D45F9E232}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommandCenter.App", "src\CommandCenter.App\CommandCenter.App.csproj", "{6A9DDE7C-D5A0-4ECF-8A2C-CA0FE786A95B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D63561F7-EFC3-461D-81A1-8ECF1C676AAD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{D63561F7-EFC3-461D-81A1-8ECF1C676AAD}.Debug|x64.Build.0 = Debug|Any CPU
+		{D63561F7-EFC3-461D-81A1-8ECF1C676AAD}.Release|x64.ActiveCfg = Release|Any CPU
+		{D63561F7-EFC3-461D-81A1-8ECF1C676AAD}.Release|x64.Build.0 = Release|Any CPU
+		{0D7D167B-4BFF-4065-89E7-CE5D45F9E232}.Debug|x64.ActiveCfg = Debug|x64
+		{0D7D167B-4BFF-4065-89E7-CE5D45F9E232}.Debug|x64.Build.0 = Debug|x64
+		{0D7D167B-4BFF-4065-89E7-CE5D45F9E232}.Release|x64.ActiveCfg = Release|x64
+		{0D7D167B-4BFF-4065-89E7-CE5D45F9E232}.Release|x64.Build.0 = Release|x64
+		{6A9DDE7C-D5A0-4ECF-8A2C-CA0FE786A95B}.Debug|x64.ActiveCfg = Debug|x64
+		{6A9DDE7C-D5A0-4ECF-8A2C-CA0FE786A95B}.Debug|x64.Build.0 = Debug|x64
+		{6A9DDE7C-D5A0-4ECF-8A2C-CA0FE786A95B}.Release|x64.ActiveCfg = Release|x64
+		{6A9DDE7C-D5A0-4ECF-8A2C-CA0FE786A95B}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
